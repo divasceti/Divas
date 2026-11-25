@@ -1,23 +1,14 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Feminine Style</title>
-
-<style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-
-img {
-    max-width: 100%;
-    height: 200px;
-    width: 200px;
-    object-fit: cover;
-
 }
 
 body {
@@ -176,66 +167,162 @@ body {
 }
 </style>
 </head>
-
 <body>
-<div class="produto">
-                <span class="coracao">♡</span>
-                <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400" alt="Conjunto alfaiataria">
-                <div class="info">
-                    <h3>Conjunto Alfaiataria</h3>
-                    <p>R$ 259,90</p>
-                </div>
-            </div>
+    <div class="categoria">
+        <div class="icone">♧</div>
+        <p>Vestidos</p>
+    </div>
 
-            <div class="produto">
-                <span class="coracao">♡</span>
-                <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=400" alt="Vestido midi">
-                <div class="info">
-                    <h3>Vestido Midi Fenda</h3>
-                    <p>R$ 199,90</p>
-                </div>
-            </div>
+    <div class="categoria">
+        <div class="icone">♧</div>
+        <p>Blusas</p>
+    </div>
 
-            <div class="produto">
-                <span class="coracao">♡</span>
-                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400" alt="Blazer">
-                <div class="info">
-                    <h3>Blazer Alfaiataria</h3>
-                    <p>R$ 279,90</p>
-                </div>
-            </div>
+    <div class="categoria">
+        <div class="icone">♧</div>
+        <p>Calças</p>
+    </div>
 
+    <div class="categoria">
+        <div class="icone">♧</div>
+        <p>Acessórios</p>
+    </div>
+
+    <div class="categoria">
+        <div class="icone">♧</div>
+        <p>Calçados</p>
+    </div>
+
+</section>
+
+<!-- NOVAS COLEÇÕES -->
+<section class="colecao">
+    <div class="colecao-texto">
+        <h2>Novas<br><i>Coleções</i></h2>
+
+        <p>Peças exclusivas para<br>
+        mulheres incríveis.</p>
+
+        <a href="#produtos" class="botao">
+            Ver coleção →
+        </a>
+    </div>
+</section>
+
+<!-- MAIS DESEJADOS -->
+<section id="produtos">
+
+    <div class="titulo-produtos">
+        <h2>Mais desejados</h2>
+        <a href="#produtos">Ver tudo →</a>
+    </div>
+
+    <div class="produtos">
+
+        <div class="produto">
+            <span class="coracao" onclick="favoritar(this)">♡</span>
+
+            <img src="../Divas/assets/Img1.jpeg"
+            alt="Conjunto feminino">
+
+            <h3>Conjunto Alfaiataria</h3>
+            <p>R$ 259,90</p>
         </div>
-    </section>
 
-</div>
+        <div class="produto">
+            <span class="coracao" onclick="favoritar(this)">♡</span>
+
+            <img src="../Divas/assets/Img2.jpeg"
+            alt="Vestido feminino">
+
+            <h3>Vestido Midi Fenda</h3>
+            <p>R$ 199,90</p>
+        </div>
+
+        <div class="produto">
+            <span class="coracao" onclick="favoritar(this)">♡</span>
+
+            <img src="../Divas/assets/Img3.jpeg"
+            alt="Blazer feminino">
+
+            <h3>Blazer Alfaiataria</h3>
+            <p>R$ 279,90</p>
+        </div>
+
+    </div>
+
+</section>
 
 <!-- MENU INFERIOR -->
-
 <nav class="menu-inferior">
 
-    <div class="item-menu ativo">
+    <a href="#" class="ativo">
         <span>⌂</span>
         Início
-    </div>
+    </a>
 
-    <div class="item-menu">
+    <a href="#produtos">
         <span>♧</span>
         Catálogo
-    </div>
+    </a>
 
-    <div class="item-menu">
+    <a href="#produtos">
         <span>♡</span>
         Favoritos
-    </div>
+    </a>
 
-    <div class="item-menu">
+    <a href="#" onclick="alert('Área da conta')">
         <span>♙</span>
         Conta
-    </div>
+    </a>
 
 </nav>
 
+<!-- JAVASCRIPT -->
+<script>
+
+// FUNÇÃO DE FAVORITAR PRODUTOS
+function favoritar(elemento) {
+
+    if (elemento.innerHTML === "♡") {
+        elemento.innerHTML = "♥️";
+        elemento.style.color = "#d8b477";
+    } else {
+        elemento.innerHTML = "♡";
+        elemento.style.color = "white";
+    }
+
+}
+
+// FUNÇÃO DE BUSCA
+function buscarProdutos() {
+
+    let pesquisa = document
+    .getElementById("busca")
+    .value.toLowerCase();
+
+    let produtos = document
+    .querySelectorAll(".produto");
+
+    produtos.forEach(function(produto) {
+
+        let nome = produto
+        .querySelector("h3")
+        .textContent.toLowerCase();
+
+        if (nome.includes(pesquisa)) {
+            produto.style.display = "block";
+        } else {
+            produto.style.display = "none";
+        }
+
+    });
+
+}
+
+</script>
+
 </body>
 </html>
-
+</body>
+</html>

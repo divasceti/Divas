@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feminine Style</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #160a06;
+    color: #e8c99b;
+}
+
+.pagina {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background: radial-gradient(
+        ellipse at center,
+        #56301c,
+        #29140b 55%,
+        #100704
+    );
+    position: relative;
+    overflow: hidden;
+}
+
+.conteudo {
+    width: 100%;
+    max-width: 450px;
+    position: relative;
+    z-index: 1;
+}
+
+/* LOGOTIPO */
+
+.logo {
+    width: 230px;
+    height: 230px;
+    margin: 0 auto 15px;
+    border: 1px solid #c6a16f;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.letras {
+    font-size: 95px;
+    font-weight: bold;
+    color: #e4bd83;
+    text-shadow: 2px 3px 8px #000;
+}
+
+.marca {
+    font-size: 19px;
+    letter-spacing: 7px;
+    margin-bottom: 90px;
+    color: #dfbd8c;
+}
+
+/* BOAS-VINDAS */
+
+.boas-vindas {
+    font-size: 45px;
+    font-style: italic;
+    font-weight: normal;
+    margin-top: 80px;
+    margin-bottom: 5px;
+    color: #e7c99d;
+}
+
+.subtitulo {
+    font-size: 17px;
+    letter-spacing: 5px;
+    margin-bottom: 55px;
+}
+
+.linha {
+    width: 45px;
+    height: 1px;
+    background: #c9a16d;
+    margin: 0 auto 35px;
+}
+
+.descricao {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+    letter-spacing: 1px;
+    color: #d9c4ad;
+    margin-bottom: 120px;
+}
+
+/* INDICADORES */
+
+.indicadores {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 65px;
+}
+
+.ponto {
+    width: 13px;
+    height: 13px;
+    border: 1px solid #d7b78d;
+    border-radius: 50%;
+}
+
+.ponto.ativo {
+    background: #e5c59a;
+}
+
+/* BOTÃO */
+
+.botao {
+    display: block;
+    width: 100%;
+    padding: 25px;
+    border: 1px solid #d9b98d;
+    border-radius: 50px;
+    background: transparent;
+    color: #ead7bc;
+    font-size: 17px;
+    letter-spacing: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #c39a65;
+    color: #1b0d07;
+}
+
+.seta {
+    font-size: 25px;
+    margin-left: 15px;
+}
+
+@media (max-width: 480px) {
+    .logo {
+        width: 200px;
+        height: 200px;
+    }
+
+    .letras {
+        font-size: 80px;
+    }
+
+    .boas-vindas {
+        font-size: 38px;
+    }
+
+    .descricao {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="produto">
+                <span class="coracao">♡</span>
+                <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400" alt="Conjunto alfaiataria">
+                <div class="info">
+                    <h3>Conjunto Alfaiataria</h3>
+                    <p>R$ 259,90</p>
+                </div>
+            </div>
+
+            <div class="produto">
+                <span class="coracao">♡</span>
+                <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=400" alt="Vestido midi">
+                <div class="info">
+                    <h3>Vestido Midi Fenda</h3>
+                    <p>R$ 199,90</p>
+                </div>
+            </div>
+
+            <div class="produto">
+                <span class="coracao">♡</span>
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400" alt="Blazer">
+                <div class="info">
+                    <h3>Blazer Alfaiataria</h3>
+                    <p>R$ 279,90</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+
+<!-- MENU INFERIOR -->
+
+<nav class="menu-inferior">
+
+    <div class="item-menu ativo">
+        <span>⌂</span>
+        Início
+    </div>
+
+    <div class="item-menu">
+        <span>♧</span>
+        Catálogo
+    </div>
+
+    <div class="item-menu">
+        <span>♡</span>
+        Favoritos
+    </div>
+
+    <div class="item-menu">
+        <span>♙</span>
+        Conta
+    </div>
+
+</nav>
+
+</body>
+</html>
+

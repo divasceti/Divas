@@ -1,19 +1,2 @@
-const formCadastro = document.getElementById("formCadastro");
-
-formCadastro.addEventListener("submit", function(event) {
-    event.preventDefault();
-
-    const nome = document.getElementById("nome").value;
-    const email = document.getElementById("emailCadastro").value;
-    const senha = document.getElementById("senhaCadastro").value;
-
-    if (senha.length < 8) {
-        alert("A senha precisa ter pelo menos 8 caracteres.");
-        return;
-    }
-
-    // Demonstração: não armazenar senhas reais no navegador.
-    alert("Cadastro recebido, " + nome + "!");
-
-    formCadastro.reset();
-});
+const formCadastro=document.getElementById('formCadastro');
+formCadastro?.addEventListener('submit',event=>{event.preventDefault();const nome=document.getElementById('nomeCadastro').value.trim();const email=document.getElementById('emailCadastro').value.trim().toLowerCase();const senha=document.getElementById('senhaCadastro').value;const confirmar=document.getElementById('confirmarSenha').value;const message=document.getElementById('cadastroMessage');message.style.display='block';if(senha.length<8){message.textContent='A senha precisa ter pelo menos 8 caracteres.';return}if(senha!==confirmar){message.textContent='As senhas não coincidem. Confira os campos.';return}localStorage.setItem('divasDemoUser',JSON.stringify({nome,email}));message.textContent='Cadastro de demonstração concluído! Você será direcionada para entrar.';formCadastro.reset();setTimeout(()=>location.href='login.html',1200)});

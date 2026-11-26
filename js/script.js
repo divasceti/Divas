@@ -17,7 +17,12 @@ const PRODUCTS = [
  {id:'p17',name:'Bolsa Off-white',category:'Bolsas',price:329.90,image:'assets/bolsa-off-white.jpg',description:'Um detalhe sofisticado para completar o visual.'},
  {id:'p18',name:'Bolsa Clássica',category:'Bolsas',price:299.90,image:'assets/bolsa-clutch-off-white.jpg',description:'Elegância em um modelo versátil.'},
  {id:'p19',name:'Bolsa Bordô',category:'Bolsas',price:349.90,image:'assets/bolsa-bordo.jpg',description:'Um toque marcante para suas produções.'},
- {id:'p20',name:'Bolsa Preta',category:'Bolsas',price:319.90,image:'assets/bolsa-preta.jpg',description:'Um clássico para acompanhar você.'}
+ {id:'p20',name:'Bolsa Preta',category:'Bolsas',price:319.90,image:'assets/bolsa-preta.jpg',description:'Um clássico para acompanhar você.'},
+ {id:'p21',name:'Bolsa Clutch Preta',category:'Bolsas',price:289.90,image:'assets/bolsa-clutch-preta-pedraria.jpg',description:'Elegância para ocasiões especiais.'},
+ {id:'p22',name:'Bolsa Preta Chevron',category:'Bolsas',price:339.90,image:'assets/bolsa-preta-chevron.jpg',description:'Um toque sofisticado para o dia a dia.'},
+ {id:'p23',name:'Bolsa Estruturada Preta',category:'Bolsas',price:329.90,image:'assets/bolsa-preta-classica-dourada.jpg',description:'Design clássico e versátil.'},
+ {id:'p24',name:'Bolsa Clutch com Brilho',category:'Bolsas',price:279.90,image:'assets/bolsa-clutch-preta-brilho.jpg',description:'Um detalhe especial para completar o look.'},
+ {id:'p25',name:'Bolsa Clutch Drapeada',category:'Bolsas',price:269.90,image:'assets/bolsa-clutch-preta-drapeada.jpg',description:'Elegância em cada detalhe.'}
 ];
 window.PRODUCTS = PRODUCTS;
 const money = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});

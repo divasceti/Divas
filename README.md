@@ -70,3 +70,6 @@ A navegação foi organizada para que o caminho principal seja: entrada → logi
 - Depois do cadastro, a cliente precisa fazer login.
 - As páginas internas verificam o acesso e redirecionam para cadastro/login se não houver sessão.
 - Este é um protótipo front-end: nome e e-mail ficam no navegador; a senha não é armazenada e não há autenticação real em servidor.
+
+
+Atualização do catálogo: cinco novos modelos foram adicionados à categoria Bolsas, mantendo as demais categorias e páginas do projeto.

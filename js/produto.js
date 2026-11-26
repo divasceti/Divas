@@ -9,6 +9,8 @@
   $('productCategory').textContent = product.category.toUpperCase();
   $('productDescription').textContent = product.id === 'p1' ? 'Conjunto moderno e sofisticado, perfeito para diversas ocasiões. A blusa com alças finas e decote drapeado valoriza o visual, enquanto a calça de alfaiataria garante conforto e elegância.' : product.description;
   $('productPrice').textContent = money(product.price);
+  const isBag = product.category === 'Bolsas';
+  if (isBag) document.querySelectorAll('.choice-group').forEach(group => group.hidden = true);
   $('productImage').src = product.image;
   $('productImage').alt = product.name;
   const galleryImages = product.images && product.images.length ? product.images : [product.image];
@@ -37,7 +39,11 @@
     const color = document.querySelector('input[name="color"]:checked')?.value || 'Marrom';
     const size = document.querySelector('input[name="size"]:checked')?.value || 'P';
     for (let i=0; i<quantity; i++) window.addToCart?.(product.id);
-    const toast = $('productToast'); toast.textContent = `${quantity} ${quantity===1?'item adicionado':'itens adicionados'} à sacola · ${color} · Tamanho ${size}`; toast.style.display = 'block';
+    const toast = $('productToast');
+    toast.textContent = isBag
+      ? `${quantity} ${quantity===1?'item adicionado':'itens adicionados'} à sacola`
+      : `${quantity} ${quantity===1?'item adicionado':'itens adicionados'} à sacola · ${color} · Tamanho ${size}`;
+    toast.style.display = 'block';
     setTimeout(() => { toast.style.display = 'none'; }, 2600);
   });
 })();

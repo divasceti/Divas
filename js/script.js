@@ -5,11 +5,19 @@ const PRODUCTS = [
  {id:'p4',name:'Blazer de Alfaiataria',category:'Blazers',price:279.90,image:'assets/blazer.jpeg',description:'Peça atemporal para diferentes combinações.'},
  {id:'p5',name:'Look Casual Elegante',category:'Conjuntos',price:189.90,image:'assets/WhatsApp Image 2026-11-04 at 08.16.47.jpeg',description:'Conforto com acabamento delicado.'},
  {id:'p6',name:'Conjunto Clássico',category:'Conjuntos',price:229.90,image:'assets/WhatsApp Image 2026-11-04 at 08.16.47 (2).jpeg',description:'Uma combinação moderna e feminina.'},
- {id:'p7',name:'Peça Essencial',category:'Blusas',price:139.90,image:'assets/7fe80091-ce0e-4a1b-a3ea-6ca5daf1070d.jpg',description:'Um essencial para renovar suas combinações.'},
  {id:'p8',name:'Regata Off-white + Jeans Wide Leg',category:'Conjuntos',price:199.90,image:'assets/look-regata-offwhite-jeans.jpg',images:['assets/look-regata-offwhite-jeans.jpg'],description:'Combinação casual e elegante com regata acetinada off-white e calça jeans de modelagem ampla.'},
  {id:'p9',name:'Conjunto Preto de Alfaiataria',category:'Conjuntos',price:229.90,image:'assets/look-preto-alfaiataria.jpg',images:['assets/look-preto-alfaiataria.jpg'],description:'Look monocromático sofisticado com blusa preta sem mangas e calça de alfaiataria.'},
  {id:'p10',name:'Vestido Longo Marrom',category:'Vestidos',price:249.90,image:'assets/vestido-longo-marrom.jpg',images:['assets/vestido-longo-marrom.jpg'],description:'Vestido longo marrom com gola alta e caimento elegante, ideal para ocasiões especiais.'},
- {id:'p11',name:'Blusa Preta + Calça Alfaiataria Bege',category:'Conjuntos',price:189.90,image:'assets/blusa-preta-calca-bege.jpg',images:['assets/blusa-preta-calca-bege.jpg','assets/blusa-preta-calca-bege-detalhe.jpg'],description:'Conjunto elegante que combina blusa preta de gola alta com calça de alfaiataria bege.'}
+ {id:'p11',name:'Blusa Preta + Calça Alfaiataria Bege',category:'Conjuntos',price:189.90,image:'assets/blusa-preta-calca-bege.jpg',images:['assets/blusa-preta-calca-bege.jpg','assets/blusa-preta-calca-bege-detalhe.jpg'],description:'Conjunto elegante que combina blusa preta de gola alta com calça de alfaiataria bege.'},
+ {id:'p12',name:'Look Clássico',category:'Conjuntos',price:219.90,image:'assets/look-classico.jpg',description:'Elegância e conforto para todos os momentos.'},
+ {id:'p13',name:'Look Elegante',category:'Conjuntos',price:239.90,image:'assets/look-elegante.jpg',description:'Uma escolha sofisticada para diversas ocasiões.'},
+ {id:'p14',name:'Alfaiataria Bege',category:'Calças',price:189.90,image:'assets/alfaiataria-bege.jpg',description:'Caimento elegante e versátil.'},
+ {id:'p15',name:'Alfaiataria Marrom',category:'Calças',price:189.90,image:'assets/alfaiataria-marrom.jpg',description:'Um toque clássico para suas combinações.'},
+ {id:'p16',name:'Look Preto',category:'Conjuntos',price:229.90,image:'assets/look-preto.jpg',description:'Visual atemporal com elegância.'},
+ {id:'p17',name:'Bolsa Off-white',category:'Bolsas',price:329.90,image:'assets/bolsa-off-white.jpg',description:'Um detalhe sofisticado para completar o visual.'},
+ {id:'p18',name:'Bolsa Clássica',category:'Bolsas',price:299.90,image:'assets/bolsa-clutch-off-white.jpg',description:'Elegância em um modelo versátil.'},
+ {id:'p19',name:'Bolsa Bordô',category:'Bolsas',price:349.90,image:'assets/bolsa-bordo.jpg',description:'Um toque marcante para suas produções.'},
+ {id:'p20',name:'Bolsa Preta',category:'Bolsas',price:319.90,image:'assets/bolsa-preta.jpg',description:'Um clássico para acompanhar você.'}
 ];
 window.PRODUCTS = PRODUCTS;
 const money = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});

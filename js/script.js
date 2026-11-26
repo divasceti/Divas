@@ -22,7 +22,15 @@ const PRODUCTS = [
  {id:'p22',name:'Bolsa Preta Chevron',category:'Bolsas',price:339.90,image:'assets/bolsa-preta-chevron.jpg',description:'Um toque sofisticado para o dia a dia.'},
  {id:'p23',name:'Bolsa Estruturada Preta',category:'Bolsas',price:329.90,image:'assets/bolsa-preta-classica-dourada.jpg',description:'Design clássico e versátil.'},
  {id:'p24',name:'Bolsa Clutch com Brilho',category:'Bolsas',price:279.90,image:'assets/bolsa-clutch-preta-brilho.jpg',description:'Um detalhe especial para completar o look.'},
- {id:'p25',name:'Bolsa Clutch Drapeada',category:'Bolsas',price:269.90,image:'assets/bolsa-clutch-preta-drapeada.jpg',description:'Elegância em cada detalhe.'}
+ {id:'p25',name:'Bolsa Clutch Drapeada',category:'Bolsas',price:269.90,image:'assets/bolsa-clutch-preta-drapeada.jpg',description:'Elegância em cada detalhe.'},
+{id:'p26',name:'Sandália Nude Salto Bloco',category:'Sapatos',price:189.90,image:'assets/sapato-sandalia-nude-salto-bloco.jpg',description:'Sandália nude com salto bloco e tiras delicadas. Uma opção elegante e confortável para compor produções especiais.'},
+ {id:'p27',name:'Sandália Preta Salto Bloco',category:'Sapatos',price:189.90,image:'assets/sapato-sandalia-preta-salto-bloco.jpg',description:'Sandália preta de salto bloco, com acabamento sofisticado e fechamento no tornozelo.'},
+ {id:'p28',name:'Scarpin Slingback Marrom',category:'Sapatos',price:229.90,image:'assets/sapato-slingback-marrom.jpg',description:'Scarpin marrom em acabamento envernizado, com bico fino e tira traseira. Ideal para looks elegantes.'},
+ {id:'p29',name:'Scarpin Marrom com Fivela',category:'Sapatos',price:229.90,image:'assets/sapato-scarpin-marrom-fivela.jpg',description:'Scarpin marrom de bico fino com detalhe de fivela, perfeito para ocasiões que pedem sofisticação.'},
+ {id:'p30',name:'Scarpin Preto Bico Fino',category:'Sapatos',price:219.90,image:'assets/sapato-scarpin-preto-bico-fino.jpg',description:'Scarpin preto clássico de bico fino e salto alto. Um modelo atemporal para elevar qualquer produção.'},
+ {id:'p31',name:'Scarpin Preto Clássico',category:'Sapatos',price:219.90,image:'assets/sapato-scarpin-preto-classico.jpg',description:'Scarpin preto com acabamento brilhante e design minimalista, versátil para o trabalho e eventos.'},
+ {id:'p32',name:'Sandália Preta de Tiras Finas',category:'Sapatos',price:199.90,image:'assets/sapato-sandalia-preta-tiras-finas.jpg',description:'Sandália preta delicada com tiras finas e salto alto, ideal para festas e ocasiões especiais.'},
+ {id:'p33',name:'Scarpin Nude Bico Fino',category:'Sapatos',price:219.90,image:'assets/sapato-scarpin-nude-bico-fino.jpg',description:'Scarpin nude de bico fino com tira no tornozelo. Um clássico elegante que combina com diferentes looks.'}
 ];
 window.PRODUCTS = PRODUCTS;
 const money = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});

@@ -73,3 +73,11 @@ A navegação foi organizada para que o caminho principal seja: entrada → logi
 
 
 Atualização do catálogo: cinco novos modelos foram adicionados à categoria Bolsas, mantendo as demais categorias e páginas do projeto.
+
+
+## Atualização — categoria Sapatos
+- Foram incluídos oito modelos de sapatos no catálogo, com imagens locais.
+- A categoria **Sapatos** possui filtro no catálogo e uma página própria (`sapatos.html`).
+- Os detalhes dos sapatos exibem numeração de 34 a 40; as peças de vestuário mantêm os tamanhos PP a GG.
+- Os ícones das categorias foram atualizados para representar visualmente vestidos, blusas, calças, conjuntos, bolsas e sapatos.
+- Os preços dos oito sapatos são valores demonstrativos e devem ser confirmados/ajustados pela loja antes da publicação.

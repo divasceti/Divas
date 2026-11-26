@@ -5,7 +5,11 @@ const PRODUCTS = [
  {id:'p4',name:'Blazer de Alfaiataria',category:'Blazers',price:279.90,image:'assets/blazer.jpeg',description:'Peça atemporal para diferentes combinações.'},
  {id:'p5',name:'Look Casual Elegante',category:'Conjuntos',price:189.90,image:'assets/WhatsApp Image 2026-11-04 at 08.16.47.jpeg',description:'Conforto com acabamento delicado.'},
  {id:'p6',name:'Conjunto Clássico',category:'Conjuntos',price:229.90,image:'assets/WhatsApp Image 2026-11-04 at 08.16.47 (2).jpeg',description:'Uma combinação moderna e feminina.'},
- {id:'p7',name:'Peça Essencial',category:'Blusas',price:139.90,image:'assets/7fe80091-ce0e-4a1b-a3ea-6ca5daf1070d.jpg',description:'Um essencial para renovar suas combinações.'}
+ {id:'p7',name:'Peça Essencial',category:'Blusas',price:139.90,image:'assets/7fe80091-ce0e-4a1b-a3ea-6ca5daf1070d.jpg',description:'Um essencial para renovar suas combinações.'},
+ {id:'p8',name:'Regata Off-white + Jeans Wide Leg',category:'Conjuntos',price:199.90,image:'assets/look-regata-offwhite-jeans.jpg',images:['assets/look-regata-offwhite-jeans.jpg'],description:'Combinação casual e elegante com regata acetinada off-white e calça jeans de modelagem ampla.'},
+ {id:'p9',name:'Conjunto Preto de Alfaiataria',category:'Conjuntos',price:229.90,image:'assets/look-preto-alfaiataria.jpg',images:['assets/look-preto-alfaiataria.jpg'],description:'Look monocromático sofisticado com blusa preta sem mangas e calça de alfaiataria.'},
+ {id:'p10',name:'Vestido Longo Marrom',category:'Vestidos',price:249.90,image:'assets/vestido-longo-marrom.jpg',images:['assets/vestido-longo-marrom.jpg'],description:'Vestido longo marrom com gola alta e caimento elegante, ideal para ocasiões especiais.'},
+ {id:'p11',name:'Blusa Preta + Calça Alfaiataria Bege',category:'Conjuntos',price:189.90,image:'assets/blusa-preta-calca-bege.jpg',images:['assets/blusa-preta-calca-bege.jpg','assets/blusa-preta-calca-bege-detalhe.jpg'],description:'Conjunto elegante que combina blusa preta de gola alta com calça de alfaiataria bege.'}
 ];
 window.PRODUCTS = PRODUCTS;
 const money = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});

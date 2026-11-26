@@ -11,7 +11,8 @@
   $('productPrice').textContent = money(product.price);
   $('productImage').src = product.image;
   $('productImage').alt = product.name;
-  $('productThumbs').innerHTML = [product.image, product.image, product.image, product.image].map((src, index) => `<button type="button" class="product-thumb ${index===0?'active':''}" data-image="${src}" aria-label="Ver imagem ${index+1}"><img src="${src}" alt=""></button>`).join('');
+  const galleryImages = product.images && product.images.length ? product.images : [product.image];
+  $('productThumbs').innerHTML = galleryImages.map((src, index) => `<button type="button" class="product-thumb ${index===0?'active':''}" data-image="${src}" aria-label="Ver imagem ${index+1}"><img src="${src}" alt=""></button>`).join('');
   $('productThumbs').addEventListener('click', event => {
     const button = event.target.closest('[data-image]'); if (!button) return;
     $('productImage').src = button.dataset.image;

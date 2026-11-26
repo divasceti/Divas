@@ -49,3 +49,24 @@ A página `index.html` continua sendo a apresentação inicial do projeto. As co
 - `pagamento.html`: gerenciamento demonstrativo das formas de pagamento.
 - `compra-sucesso.html`: confirmação após finalizar o pedido.
 A Sacola está disponível na navegação inferior das páginas principais e o botão de finalizar leva ao checkout. O fluxo é demonstrativo e não realiza cobranças reais.
+
+
+## Ordem de navegação atualizada
+1. `index.html` — tela de entrada, com opções Entrar e Criar minha conta.
+2. `login.html` — login demonstrativo; após validar o e-mail cadastrado, direciona para `telainicial.html`.
+3. `cadastro.html` — cadastro demonstrativo; após concluir, direciona para `login.html`.
+4. `telainicial.html` — tela inicial da loja, acessada depois do login.
+5. `catalogo.html` e `produto.html` — catálogo e detalhes dos produtos.
+6. `favoritos.html` e `sacola.html` — favoritos e sacola.
+7. `checkout.html`, `pagamento.html` e `compra-sucesso.html` — etapas da compra.
+8. `conta.html`, `dados.html`, `enderecos.html` e `pedidos.html` — área da cliente.
+
+A navegação foi organizada para que o caminho principal seja: entrada → login ou cadastro → tela inicial → loja.
+
+
+## Acesso obrigatório por conta
+- A primeira tela direciona a cliente para criar uma conta.
+- O cadastro é obrigatório antes do primeiro acesso à loja.
+- Depois do cadastro, a cliente precisa fazer login.
+- As páginas internas verificam o acesso e redirecionam para cadastro/login se não houver sessão.
+- Este é um protótipo front-end: nome e e-mail ficam no navegador; a senha não é armazenada e não há autenticação real em servidor.

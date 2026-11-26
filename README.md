@@ -20,3 +20,14 @@ Abra `index.html` no navegador. A navegação principal é:
 
 ## Importante
 Este projeto é um protótipo front-end. Não possui backend, pagamentos, estoque, pedidos, autenticação segura ou login real. O cadastro guarda apenas nome e e-mail localmente; a senha não é armazenada. Antes de publicar, conecte um backend seguro e revise os textos legais.
+
+
+## Páginas adicionadas
+- `sacola.html`: sacola e resumo dos itens.
+- `checkout.html`: revisão e finalização do pedido.
+- `pagamento.html`: gerenciamento demonstrativo de formas de pagamento.
+- `compra-sucesso.html`: confirmação do pedido.
+- `pedidos.html`: histórico de pedidos.
+- `conta.html`, `enderecos.html` e `dados.html`: área da conta e dados da cliente.
+
+O fluxo de compra é demonstrativo e utiliza `localStorage` no navegador. Não realiza cobrança nem processa dados reais de pagamento.

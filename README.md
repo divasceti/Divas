@@ -31,3 +31,13 @@ Este projeto é um protótipo front-end. Não possui backend, pagamentos, estoqu
 - `conta.html`, `enderecos.html` e `dados.html`: área da conta e dados da cliente.
 
 O fluxo de compra é demonstrativo e utiliza `localStorage` no navegador. Não realiza cobrança nem processa dados reais de pagamento.
+
+## Páginas adicionadas
+- `produto.html`: detalhes do produto, seleção de cor e tamanho, quantidade, favoritos e adicionar à sacola.
+- `sacola.html`: revisão dos itens e cupom.
+- `checkout.html`: revisão final do pedido.
+- `pagamento.html`: gerenciamento demonstrativo das formas de pagamento.
+- `compra-sucesso.html`: confirmação do pedido.
+- `conta.html`, `dados.html`, `enderecos.html` e `pedidos.html`: área da cliente.
+
+A página `index.html` continua sendo a apresentação inicial do projeto. As compras são demonstrativas e não processam pagamentos reais.

@@ -41,3 +41,11 @@ O fluxo de compra é demonstrativo e utiliza `localStorage` no navegador. Não r
 - `conta.html`, `dados.html`, `enderecos.html` e `pedidos.html`: área da cliente.
 
 A página `index.html` continua sendo a apresentação inicial do projeto. As compras são demonstrativas e não processam pagamentos reais.
+
+
+### Sacola e finalização da compra
+- `sacola.html`: página Minha Sacola, com itens, quantidades, remoção, cupom e resumo.
+- `checkout.html`: revisão final, endereço de entrega, forma de pagamento e botão Finalizar Pedido.
+- `pagamento.html`: gerenciamento demonstrativo das formas de pagamento.
+- `compra-sucesso.html`: confirmação após finalizar o pedido.
+A Sacola está disponível na navegação inferior das páginas principais e o botão de finalizar leva ao checkout. O fluxo é demonstrativo e não realiza cobranças reais.

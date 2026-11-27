@@ -94,3 +94,11 @@ Atualização do catálogo: cinco novos modelos foram adicionados à categoria B
 - Os cinco novos modelos foram cadastrados por R$ 189,90, seguindo o padrão de preço das calças já existentes.
 - Os quatro vestidos que estavam sem valor receberam preços no mesmo formato do catálogo: R$ 219,90, R$ 229,90 e R$ 259,90 (dois modelos).
 - Os valores adicionados são sugestões demonstrativas e devem ser confirmados pela loja antes da publicação.
+
+
+## Atualização — ícones personalizados e revisão do catálogo
+- O ícone da categoria **Blusas** foi substituído pela imagem enviada.
+- O ícone da categoria **Bolsas** utiliza a imagem de sacola enviada.
+- A imagem de pedidos realizados foi aplicada ao acesso **Meus pedidos** na conta e ao cabeçalho da página de pedidos.
+- Os quatro vestidos que tinham a expressão “Preço sob consulta” na descrição, apesar de já possuírem preço cadastrado, tiveram essa informação contraditória removida.
+- A revisão dos produtos confirmou que os itens cadastrados já possuem preço e descrição. Os preços existentes foram preservados.

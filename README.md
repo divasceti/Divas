@@ -87,3 +87,10 @@ Atualização do catálogo: cinco novos modelos foram adicionados à categoria B
 - Foram acrescentados quatro modelos à categoria Vestidos, com suas imagens no catálogo e na página de detalhes.
 - Como os preços não foram informados, os novos vestidos aparecem como **Preço sob consulta** e não podem ser adicionados à sacola até a definição do valor.
 - Os campos de senha no login e no cadastro agora têm um ícone dourado para mostrar/ocultar o texto digitado.
+
+
+## Atualização — calças e preços
+- Foram adicionados cinco modelos à categoria **Calças**, com imagens locais: alfaiataria vinho flare, pantalona vinho, pantalona preta, alfaiataria bege e alfaiataria marrom.
+- Os cinco novos modelos foram cadastrados por R$ 189,90, seguindo o padrão de preço das calças já existentes.
+- Os quatro vestidos que estavam sem valor receberam preços no mesmo formato do catálogo: R$ 219,90, R$ 229,90 e R$ 259,90 (dois modelos).
+- Os valores adicionados são sugestões demonstrativas e devem ser confirmados pela loja antes da publicação.

@@ -83,7 +83,7 @@ Atualização do catálogo: cinco novos modelos foram adicionados à categoria B
 - Os preços dos oito sapatos são valores demonstrativos e devem ser confirmados/ajustados pela loja antes da publicação.
 
 
-## Atualização — vestidos e calças
-- Foram acrescentados seis modelos de vestidos longos e três modelos de calças de alfaiataria ao catálogo.
-- As imagens estão salvas localmente na pasta `assets` e os produtos aparecem nas categorias Vestidos e Calças.
-- Os preços dos novos itens são demonstrativos e podem ser ajustados pela loja.
+## Atualização — vestidos e acesso
+- Foram acrescentados quatro modelos à categoria Vestidos, com suas imagens no catálogo e na página de detalhes.
+- Como os preços não foram informados, os novos vestidos aparecem como **Preço sob consulta** e não podem ser adicionados à sacola até a definição do valor.
+- Os campos de senha no login e no cadastro agora têm um ícone dourado para mostrar/ocultar o texto digitado.

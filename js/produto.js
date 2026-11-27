@@ -8,7 +8,13 @@
   $('productName').textContent = product.id === 'p1' ? 'Blusa Corset + Calça Alfaiataria' : product.name;
   $('productCategory').textContent = product.category.toUpperCase();
   $('productDescription').textContent = product.id === 'p1' ? 'Conjunto moderno e sofisticado, perfeito para diversas ocasiões. A blusa com alças finas e decote drapeado valoriza o visual, enquanto a calça de alfaiataria garante conforto e elegância.' : product.description;
-  $('productPrice').textContent = money(product.price);
+  $('productPrice').textContent = product.price == null ? 'Preço sob consulta' : money(product.price);
+  if (product.price == null) {
+    const addButton = $('addProductToCart');
+    addButton.disabled = true;
+    addButton.textContent = 'PREÇO SOB CONSULTA';
+    addButton.setAttribute('aria-label', 'Preço sob consulta');
+  }
   const isBag = product.category === 'Bolsas';
   const isShoe = product.category === 'Sapatos';
   if (isBag) document.querySelectorAll('.choice-group').forEach(group => group.hidden = true);

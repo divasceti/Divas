@@ -27,3 +27,13 @@
 .orders-title>img{width:76px;height:76px;object-fit:contain;border-radius:12px}
 .orders-title>div{min-width:0}
 @media(max-width:560px){.orders-title>img{width:62px;height:62px}}
+
+/* Ícones dourados do menu e atalhos */
+.account-menu .menu-image-icon{width:40px;height:40px;flex-basis:40px}
+.account-menu .menu-image-icon img{border-radius:0;object-fit:contain}
+.header-cart{position:relative;display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;margin-left:auto;color:var(--gold2);border:1px solid rgba(213,174,112,.45);border-radius:50%;flex:0 0 auto}
+.header-cart svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.header-cart b{position:absolute;top:-4px;right:-4px;min-width:17px;height:17px;border-radius:50%;display:grid;place-items:center;background:var(--gold2);color:#21170d;font-size:10px;padding:0 3px}
+.back-arrow{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid rgba(213,174,112,.45);border-radius:50%;color:var(--gold2);font-size:23px;text-decoration:none;flex-shrink:0}
+.account-back{margin-left:auto}
+@media(max-width:760px){.header-cart{margin-left:auto}.topbar{gap:10px}}

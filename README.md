@@ -70,3 +70,27 @@ A navegação foi organizada para que o caminho principal seja: entrada → logi
 - Depois do cadastro, a cliente precisa fazer login.
 - As páginas internas verificam o acesso e redirecionam para cadastro/login se não houver sessão.
 - Este é um protótipo front-end: nome e e-mail ficam no navegador; a senha não é armazenada e não há autenticação real em servidor.
+
+
+Atualização do catálogo: cinco novos modelos foram adicionados à categoria Bolsas, mantendo as demais categorias e páginas do projeto.
+
+
+## Atualização — categoria Sapatos
+- Foram incluídos oito modelos de sapatos no catálogo, com imagens locais.
+- A categoria **Sapatos** possui filtro no catálogo e uma página própria (`sapatos.html`).
+- Os detalhes dos sapatos exibem numeração de 34 a 40; as peças de vestuário mantêm os tamanhos PP a GG.
+- Os ícones das categorias foram atualizados para representar visualmente vestidos, blusas, calças, conjuntos, bolsas e sapatos.
+- Os preços dos oito sapatos são valores demonstrativos e devem ser confirmados/ajustados pela loja antes da publicação.
+
+
+## Atualização — vestidos e acesso
+- Foram acrescentados quatro modelos à categoria Vestidos, com suas imagens no catálogo e na página de detalhes.
+- Como os preços não foram informados, os novos vestidos aparecem como **Preço sob consulta** e não podem ser adicionados à sacola até a definição do valor.
+- Os campos de senha no login e no cadastro agora têm um ícone dourado para mostrar/ocultar o texto digitado.
+
+
+## Atualização — calças e preços
+- Foram adicionados cinco modelos à categoria **Calças**, com imagens locais: alfaiataria vinho flare, pantalona vinho, pantalona preta, alfaiataria bege e alfaiataria marrom.
+- Os cinco novos modelos foram cadastrados por R$ 189,90, seguindo o padrão de preço das calças já existentes.
+- Os quatro vestidos que estavam sem valor receberam preços no mesmo formato do catálogo: R$ 219,90, R$ 229,90 e R$ 259,90 (dois modelos).
+- Os valores adicionados são sugestões demonstrativas e devem ser confirmados pela loja antes da publicação.

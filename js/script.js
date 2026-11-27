@@ -31,6 +31,17 @@ const PRODUCTS = [
  {id:'p31',name:'Scarpin Preto Clássico',category:'Sapatos',price:219.90,image:'assets/sapato-scarpin-preto-classico.jpg',description:'Scarpin preto com acabamento brilhante e design minimalista, versátil para o trabalho e eventos.'},
  {id:'p32',name:'Sandália Preta de Tiras Finas',category:'Sapatos',price:199.90,image:'assets/sapato-sandalia-preta-tiras-finas.jpg',description:'Sandália preta delicada com tiras finas e salto alto, ideal para festas e ocasiões especiais.'},
  {id:'p33',name:'Scarpin Nude Bico Fino',category:'Sapatos',price:219.90,image:'assets/sapato-scarpin-nude-bico-fino.jpg',description:'Scarpin nude de bico fino com tira no tornozelo. Um clássico elegante que combina com diferentes looks.'}
+
+ {id:'p34',name:'Vestido Longo Bordô Ombro a Ombro',category:'Vestidos',price:249.90,image:'assets/vestido-longo-bordo-ombro-a-ombro.jpg',images:['assets/vestido-longo-bordo-ombro-a-ombro.jpg'],description:'Vestido longo em tom bordô, com decote ombro a ombro, drapeado na cintura e fenda lateral. Elegante para ocasiões especiais.'},
+ {id:'p35',name:'Vestido Longo Preto de Um Ombro',category:'Vestidos',price:249.90,image:'assets/vestido-longo-preto-um-ombro.jpg',images:['assets/vestido-longo-preto-um-ombro.jpg'],description:'Vestido longo preto de um ombro só, com caimento fluido e detalhe de tecido sobre o ombro.'},
+ {id:'p36',name:'Vestido Longo Marrom de Um Ombro',category:'Vestidos',price:249.90,image:'assets/vestido-longo-marrom-um-ombro.jpg',images:['assets/vestido-longo-marrom-um-ombro.jpg'],description:'Vestido longo marrom acetinado, com decote assimétrico e drapeado elegante.'},
+ {id:'p37',name:'Vestido Longo Marrom com Gola Alta',category:'Vestidos',price:249.90,image:'assets/vestido-longo-marrom-gola-alta.jpg',images:['assets/vestido-longo-marrom-gola-alta.jpg'],description:'Vestido longo marrom com gola alta, recorte frontal e caimento sofisticado.'},
+ {id:'p38',name:'Vestido Longo Preto com Recorte',category:'Vestidos',price:249.90,image:'assets/vestido-longo-preto-recorte.jpg',images:['assets/vestido-longo-preto-recorte.jpg'],description:'Vestido longo preto de um ombro só, com detalhe de recorte lateral e fenda.'},
+ {id:'p39',name:'Vestido Longo Bordô Tomara que Caia',category:'Vestidos',price:249.90,image:'assets/vestido-longo-bordo-tomara-que-caia.jpg',images:['assets/vestido-longo-bordo-tomara-que-caia.jpg'],description:'Vestido longo bordô tomara que caia, com drapeado na cintura e fenda lateral.'},
+ {id:'p40',name:'Calça de Alfaiataria Bordô Flare',category:'Calças',price:189.90,image:'assets/calca-alfaiataria-bordo-flare.jpg',images:['assets/calca-alfaiataria-bordo-flare.jpg'],description:'Calça de alfaiataria bordô com modelagem flare, cintura alta e acabamento clássico.'},
+ {id:'p41',name:'Calça de Alfaiataria Bordô Reta',category:'Calças',price:189.90,image:'assets/calca-alfaiataria-bordo-reta.jpg',images:['assets/calca-alfaiataria-bordo-reta.jpg'],description:'Calça de alfaiataria bordô de corte reto, cintura alta e visual elegante.'},
+ {id:'p42',name:'Calça de Alfaiataria Preta Pantalona',category:'Calças',price:189.90,image:'assets/calca-alfaiataria-preta-pantalona.jpg',images:['assets/calca-alfaiataria-preta-pantalona.jpg'],description:'Calça preta de alfaiataria com modelagem pantalona e caimento amplo.'}
+
 ];
 window.PRODUCTS = PRODUCTS;
 const money = n => n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});

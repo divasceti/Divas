@@ -81,3 +81,9 @@ Atualização do catálogo: cinco novos modelos foram adicionados à categoria B
 - Os detalhes dos sapatos exibem numeração de 34 a 40; as peças de vestuário mantêm os tamanhos PP a GG.
 - Os ícones das categorias foram atualizados para representar visualmente vestidos, blusas, calças, conjuntos, bolsas e sapatos.
 - Os preços dos oito sapatos são valores demonstrativos e devem ser confirmados/ajustados pela loja antes da publicação.
+
+
+## Atualização — vestidos e calças
+- Foram acrescentados seis modelos de vestidos longos e três modelos de calças de alfaiataria ao catálogo.
+- As imagens estão salvas localmente na pasta `assets` e os produtos aparecem nas categorias Vestidos e Calças.
+- Os preços dos novos itens são demonstrativos e podem ser ajustados pela loja.

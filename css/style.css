@@ -17,6 +17,11 @@
 @media(max-width:760px){.product-detail-grid{grid-template-columns:1fr;gap:24px}.product-gallery{grid-template-columns:68px minmax(0,1fr);gap:10px}.product-thumb{height:94px}.product-main-image{height:520px;min-height:0}.product-detail-info{padding:0 4px}.product-detail-info h1{font-size:35px}.product-description{font-size:14px}.product-detail-price{font-size:30px}.product-benefits{margin-top:25px}.product-benefits>div{gap:5px;font-size:9px}.product-benefits b{font-size:18px}.product-benefits small{font-size:8px}.product-topbar .brand-name{display:none}.product-topbar .brand img{width:42px;height:42px}.product-shortcuts{font-size:24px;gap:13px}}
 @media(max-width:420px){.product-main-image{height:440px}.product-gallery{grid-template-columns:58px minmax(0,1fr)}.product-thumb{height:82px}.product-benefits{padding:12px 4px}.product-benefits>div{flex-direction:column;text-align:center}}
 
+.caminhao{
+width: 25px;
+height: 20px;
+}
+
 /* Campo de senha com controle de visibilidade dourado */
 .password-wrap{position:relative;display:flex;align-items:center}.password-wrap input{padding-right:54px!important}.password-toggle{position:absolute;right:9px;top:50%;transform:translateY(-50%);width:38px;height:38px;display:grid;place-items:center;border:0;border-radius:50%;background:transparent;color:var(--gold2);cursor:pointer}.password-toggle svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.password-toggle:hover,.password-toggle:focus-visible{background:rgba(213,174,112,.12);outline:1px solid var(--gold)}.product-add:disabled{opacity:.75;cursor:not-allowed}
 

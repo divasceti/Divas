@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,11 +8,12 @@
   <title>Detalhes do produto | Feminine Style</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
   <header class="wrap topbar product-topbar">
     <a class="back-arrow" href="catalogo.html" aria-label="Voltar ao catálogo">‹</a>
     <a class="brand" href="telainicial.html"><img src="assets/logo.jpeg" alt="Logo Feminine Style"><span class="brand-name">FEMININE STYLE</span></a>
-    <div class="product-shortcuts"><a href="favoritos.html" aria-label="Favoritos">♡</a><a href="sacola.html" aria-label="Sacola">♧</a></div>
+    <div class="product-shortcuts"><a href="favoritos.html" aria-label="Favoritos">♡</a><a href="sacola.html" aria-label="Sacola"><img class="bolsa" src="./assets/category-icons/bolsa.png" alt=""></a></div>
   </header>
   <main class="wrap with-bottom product-detail-page">
     <div class="product-detail-grid">
@@ -24,17 +26,33 @@
         <h1 id="productName">Blusa Corset + Calça Alfaiataria</h1>
         <p class="product-description" id="productDescription">Conjunto moderno e sofisticado, perfeito para diversas ocasiões. Uma combinação elegante e confortável para compor seu look.</p>
         <div class="product-detail-price" id="productPrice">R$ 259,90</div>
-        <fieldset class="choice-group"><legend>Cor:</legend><div class="color-options"><label class="color-choice selected"><input type="radio" name="color" value="Marrom" checked><span style="--swatch:#59301f"></span><small>Marrom</small></label><label class="color-choice"><input type="radio" name="color" value="Bege"><span style="--swatch:#e8d0b3"></span><small>Bege</small></label><label class="color-choice"><input type="radio" name="color" value="Preto"><span style="--swatch:#090909"></span><small>Preto</small></label></div></fieldset>
-        <fieldset class="choice-group"><legend>Tamanho:</legend><div class="size-options"> <label><input type="radio" name="size" value="PP"><span>PP</span></label><label class="selected"><input type="radio" name="size" value="P" checked><span>P</span></label><label><input type="radio" name="size" value="M"><span>M</span></label><label><input type="radio" name="size" value="G"><span>G</span></label><label><input type="radio" name="size" value="GG"><span>GG</span></label></div></fieldset>
-        <div class="quantity-select"><span>Quantidade:</span><div class="qty-control"><button type="button" id="qtyMinus" aria-label="Diminuir quantidade">−</button><strong id="productQty">1</strong><button type="button" id="qtyPlus" aria-label="Aumentar quantidade">+</button></div></div>
-        <button class="btn btn-block product-add" id="addProductToCart" type="button">♧ &nbsp; ADICIONAR À SACOLA</button>
+        <fieldset class="choice-group">
+          <legend>Cor:</legend>
+          <div class="color-options"><label class="color-choice selected"><input type="radio" name="color" value="Marrom" checked><span style="--swatch:#59301f"></span><small>Marrom</small></label><label class="color-choice"><input type="radio" name="color" value="Bege"><span style="--swatch:#e8d0b3"></span><small>Bege</small></label><label class="color-choice"><input type="radio" name="color" value="Preto"><span style="--swatch:#090909"></span><small>Preto</small></label></div>
+        </fieldset>
+        <fieldset class="choice-group">
+          <legend>Tamanho:</legend>
+          <div class="size-options"> <label><input type="radio" name="size" value="PP"><span>PP</span></label><label class="selected"><input type="radio" name="size" value="P" checked><span>P</span></label><label><input type="radio" name="size" value="M"><span>M</span></label><label><input type="radio" name="size" value="G"><span>G</span></label><label><input type="radio" name="size" value="GG"><span>GG</span></label></div>
+        </fieldset>
+        <div class="quantity-select"><span>Quantidade:</span>
+          <div class="qty-control"><button type="button" id="qtyMinus" aria-label="Diminuir quantidade">−</button><strong id="productQty">1</strong><button type="button" id="qtyPlus" aria-label="Aumentar quantidade">+</button></div>
+        </div>
+        <button class="btn btn-block product-add" id="addProductToCart" type="button"><img class="sacola" src="./assets/category-icons/sacola.png" alt=""> &nbsp; ADICIONAR À SACOLA</button>
         <div class="product-detail-actions"><button type="button" id="toggleProductFavorite">♡ &nbsp; Adicionar aos favoritos</button><span>↗</span></div>
-        <div class="product-benefits"><div><img class="caminhao" src="./assets/category-icons/caminhao.jpg" alt="Entrega rápida"><span>Entrega rápida<small>para todo o Brasil</small></span></div><div><b>♢</b><span>Compra segura<small>e garantida</small></span></div><div><b>▤</b><span>Parcele em até<small>12x no cartão</small></span></div></div>
+        <div class="product-benefits">
+          <div><img class="caminhao" src="./assets/category-icons/caminhao.jpg" alt="Entrega rápida"><span>Entrega rápida<small>para todo o Brasil</small></span></div>
+          <div><img class="escudo" src="./assets/category-icons/escudo.png" alt=""><span>Compra segura<small>e garantida</small></span></div>
+          <div><b>▤</b><span>Parcele em até<small>12x no cartão</small></span></div>
+        </div>
         <p class="toast" id="productToast" role="status"></p>
       </section>
     </div>
   </main>
   <nav class="bottom-nav"><a href="telainicial.html"><span>⌂</span>Início</a><a class="active" href="catalogo.html"><span>♧</span>Catálogo</a><a href="favoritos.html"><span>♡</span>Favoritos</a><a href="sacola.html"><span>♧</span>Sacola <b data-cart-count hidden></b></a><a href="conta.html"><span>♙</span>Conta</a></nav>
-  <script src="js/script.js"></script><script src="js/novas-paginas.js"></script><script src="js/produto.js"></script>
-<script src="js/auth-guard.js"></script></body>
+  <script src="js/script.js"></script>
+  <script src="js/novas-paginas.js"></script>
+  <script src="js/produto.js"></script>
+  <script src="js/auth-guard.js"></script>
+</body>
+
 </html>
